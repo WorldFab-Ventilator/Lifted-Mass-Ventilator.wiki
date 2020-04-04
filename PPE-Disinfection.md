@@ -14,6 +14,7 @@ Increasing levels of protection can be constructed from common materials:
 *N95 painters mask with safety glasses and gloves.
 *A hooded shell and pants, removed and disinfected after exposure
 * A tyvek painters suit covers the full body.
+* [List of DIY mask designs](https://knowm.org/a-current-list-of-diy-masks-for-the-covid-19-pandemic/)
 * A flat shield cut from the circumference of a 2l bottle can be taped inside out to a bike helmet or hat for an additional layer of protection.
 * Adding a with Tyvek cut and taped to seal the perimeter of the mask and helmet and holes will form a hood that drapes over the shoulders.
-* [Face Shield from 2fL bottle](https://www.treehugger.com/sustainable-product-design/build-your-own-face-mask-and-respirator-empty-soda-bottles.html) seals the face.  The tubing can be connected to a filter and 12V fan to provide positive pressurization.
+* [Face Shield from 2fL bottle](https://issuu.com/mark77a/docs/diy_virus_mask_and_goggles_from_2l_pet_bottle) seals the face.  The tubing can be connected to a filter and 12V fan to provide positive pressurization.
