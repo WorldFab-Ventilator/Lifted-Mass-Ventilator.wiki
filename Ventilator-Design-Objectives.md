@@ -7,8 +7,8 @@
 * [GE Healthcare](https://www.gehealthcare.com/products/ventilators)
 
 
-##Open Source Ventilator Designs
-*[MIT Emergenct Ventilator Project](https://e-vent.mit.edu/)
+## Open Source Ventilator Designs
+*[MIT Emergency Ventilator Project](https://e-vent.mit.edu/)
 *[OpenVent Git](https://github.com/mhollfelder/openvent)
 *[Git AIR Automatic Inhalation Resuscitator](https://the-air-project.github.io/)
 * [F1000 Reseaerch reiew of open source ventilators](https://f1000research.com/articles/9-218)
