@@ -1,7 +1,7 @@
 ## Ventilator Manufacturers
 * [Medtronic](https://www.medtronic.com/covidien/en-us/ventilators.html)
 
-** [Medtronic Open Ventilator Specifications](https://www.medtronic.com/us-en/e/open-files.html?cmpid=vanity_url_medtronic_com_openventilator_Corp_US_Covid19_FY20)
+*     * [Medtronic Open Ventilator Specifications](https://www.medtronic.com/us-en/e/open-files.html?cmpid=vanity_url_medtronic_com_openventilator_Corp_US_Covid19_FY20)
 * [Ventec Life Systems](https://www.venteclife.com/)
 * [Philips Ventilation](https://www.usa.philips.com/healthcare/solutions/breathing-and-respiratory-care/ventilation)
 * [Hamilton Medical Ventilators](https://www.hamilton-medical.com/en_US/)
