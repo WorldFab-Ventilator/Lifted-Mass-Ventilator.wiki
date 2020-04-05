@@ -21,5 +21,5 @@ Increasing levels of protection can be constructed from common materials:
 
 Masks
 * [Basic N95](https://www.3m.com/3M/en_US/company-us/all-3m-products/~/3M-Health-Care-Particulate-Respirator-and-Surgical-Mask-1860S-Small-N95-120-EA-Case/?N=5002385+8709322+8711405+8720539+3294795977&rt=rud)
-* PAPR Powered and Supplied Air Respiratory protection  [3M PAPR](https://www.3m.com/3M/en_US/company-us/all-3m-products/~/All-3M-Products/Safety/Personal-Safety/Personal-Protective-Equipment/Powered-Supplied-Air-Respirators/?N=5002385+8709322+8711017+8711405+8720539+8720547+3294857497&rt=r3)
+* 3M PAPR Powered and Supplied Air Respiratory protection](https://www.3m.com/3M/en_US/company-us/all-3m-products/~/All-3M-Products/Safety/Personal-Safety/Personal-Protective-Equipment/Powered-Supplied-Air-Respirators/?N=5002385+8709322+8711017+8711405+8720539+8720547+3294857497&rt=r3)
 *[3m PAPR hood ](https://www.3m.com/3M/en_US/company-us/all-3m-products/~/3M-Versaflo-Easy-Clean-PAPR-Kit-TR-600-ECK-1-EA-Case/?N=5002385+8711405+3292439726&preselect=8709322+8720539+8733744&rt=rud)
