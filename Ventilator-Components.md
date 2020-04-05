@@ -32,6 +32,12 @@ Tidal Volume Adjustment
 * reusable bags use silicone for autoclaving reuse, superior grades of silicone have greater life prices $50-100+ vs $8+  Some reusable resuscitators are made of synthetic rubber or another material that can be sterilized but is less durable than silicone. 
 * disposables  vinyl (PVC) or other non-durable materials. $5-35
 
+## Ambu Dimensions
+[Ambu.com oval plus reusable silicone resuscitator specs](https://www.ambu.com/emergency-care-and-training/resuscitators/product/ambu-oval-plus-silicone-resuscitator)  Adult (1475 ml) 295 long x 127 dia Weight 350g
+* [Ambu Spur2 disposable Specs](https://www.ambu.com/emergency-care-and-training/resuscitators/product/ambu-spur-ii) one hand 600ml two hands 1000ml Adult volume delivered from 1547 volume, pressure valve 40 cm-H20
+dead space < 5ml + 10% of delivered volume 284 long x 127 dia
+
+
 ## Suppliers
 * [CPRsavers.com](https://www.cpr-savers.com/BVMs-Bag-Valve-Masks_c_364.html)
 * [Ambugag AED Superstore &16](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir.html) $16 or 12/$196 Shipping $20
