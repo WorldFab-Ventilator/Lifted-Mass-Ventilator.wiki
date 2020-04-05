@@ -33,8 +33,8 @@ Tidal Volume Adjustment
 * disposables  vinyl (PVC) or other non-durable materials. $5-35
 
 ## Suppliers
-*[CPRsavers.com](https://www.cpr-savers.com/BVMs-Bag-Valve-Masks_c_364.html)
-* [Ambugag AED Superstore &16](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir.html) $16 or 12/$196
+* [CPRsavers.com](https://www.cpr-savers.com/BVMs-Bag-Valve-Masks_c_364.html)
+* [Ambugag AED Superstore &16](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir.html) $16 or 12/$196 Shipping $20
 * [Ambu bag with PEEP valve](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir-peep-valve-bvm.html)
 * [Laerdal reusable silicone 1600ml adult](https://www.aedsuperstore.com/laerdal-lsr-reusable-resuscitator-without-mask-adult.html)
 * [Allied Health Care Disposable Oxygen Bag Mask - American Lifeguard](http://www.americanlifeguard.net/Allied-Healthcare-Disposable-Oxygen-Bag-Valve-Mask-BVM-Adult-Individual/productinfo/L670-040/) $12 + $30 ship
