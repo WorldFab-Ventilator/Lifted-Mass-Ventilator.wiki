@@ -39,7 +39,7 @@ dead space < 5ml + 10% of delivered volume 284 long x 127 dia
 
 
 ## Suppliers
-* [CPRsavers.com](https://www.cpr-savers.com/BVMs-Bag-Valve-Masks_c_364.html)
+* [CPRsavers.com](https://www.cpr-savers.com/BVMs-Bag-Valve-Masks_c_364.html) has best prices I found with free ship over $100
 * [Ambugag AED Superstore &16](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir.html) $16 or 12/$196 Shipping $20
 * [Ambu bag with PEEP valve](https://www.aedsuperstore.com/ambu-bag-spur-ii-adult-resuscitator-with-adult-mask-and-oxygen-reservoir-peep-valve-bvm.html)
 * [Laerdal reusable silicone 1600ml adult](https://www.aedsuperstore.com/laerdal-lsr-reusable-resuscitator-without-mask-adult.html)
